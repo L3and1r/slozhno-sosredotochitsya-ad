@@ -6,10 +6,15 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  margin: 0;
+}
+
 body {
   min-inline-size: 375px;
   max-inline-size: 1440px;
-  margin: 0 auto;
+  margin-inline: auto;
 }
 
 h1,
@@ -29,6 +34,7 @@ ul {
 }
 
 picture {
+  display: block;
   margin: 0;
   padding: 0;
 }
