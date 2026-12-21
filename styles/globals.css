@@ -33,10 +33,21 @@ picture {
   padding: 0;
 }
 
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
 button,
+input,
 a {
   color: currentColor;
   font-family: inherit;
   font-size: inherit;
   line-height: inherit;
+}
+
+button,
+input {
+  appearance: none;
 }
